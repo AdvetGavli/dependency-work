@@ -1,0 +1,7 @@
+{
+  "dependencies": [
+    "requests",
+    "numpy",
+    "pandas"
+  ]
+}

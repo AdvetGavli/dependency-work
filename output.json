@@ -1,0 +1,17 @@
+[
+    {
+        "name": "requests",
+        "version": "unknown",
+        "description": "No description available"
+    },
+    {
+        "name": "numpy",
+        "version": "unknown",
+        "description": "No description available"
+    },
+    {
+        "name": "pandas",
+        "version": "unknown",
+        "description": "No description available"
+    }
+]
